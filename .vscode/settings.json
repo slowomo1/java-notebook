@@ -3,5 +3,8 @@
     "java.project.outputPath": "bin",
     "java.project.referencedLibraries": [
         "lib/**/*.jar"
-    ]
+    ],
+    "editor.fontSize": 13,
+    "editor.wordWrap": "on",
+    "editor.mouseWheelZoom": false
 }
